@@ -89,13 +89,12 @@ tracks.forEach(t => {
     <audio controls preload="none" src="${t.file}"></audio>
     <div class="actions">
       <a class="download" href="${t.file}" download>Download</a>
-      <span class="status">Mix coming soon — file: <code>${t.file}</code></span>
+      <span class="status">Ready to listen and download</span>
     </div>`;
-  // If the file loads, hide the "coming soon" note and enable download.
+  // Only show "coming soon" if the file genuinely fails to load.
   const audio = li.querySelector('audio');
   const status = li.querySelector('.status');
-  audio.addEventListener('loadedmetadata', () => { status.textContent = 'Ready to listen and download'; });
-  audio.addEventListener('error', () => { status.textContent = 'Mix coming soon — file: ' + t.file; });
+  audio.addEventListener('error', () => { status.textContent = 'Mix coming soon'; });
   list.appendChild(li);
 });
 </script>
