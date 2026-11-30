@@ -27,27 +27,24 @@ Tracks 1–3 are the opening other numbers / spoken pieces. The Requiem starts a
 
 Some of tracks 1–3 and 9–12 are Darrin speaking. Mark those as “Spoken word” when naming them.
 
-## How to add mixes
+## Mixes
 
-All 12 mixes are uploaded in Muse (Nov 30, 2026) — total about 149 MB, 0.7–22.5 MB each. The MP3 files themselves are not in this repo yet, because Muse's GitHub connection only pushes text files. Add them here from your Mac, where the originals live:
+All 12 mixes are in `audio/` (Nov 30, 2026) — total about 149 MB, 0.7–22.5 MB each, with their original filenames. The page in `index.html` links directly to those filenames, so no renaming is needed:
 
-1. On GitHub, open this repo → `audio/` → Add file → Upload files.
-2. Drop in the 12 MP3s, renamed to these names (all under 25 MB, so web upload works):
-   - `audio/01.mp3` (5.3 MB, choral-arts-chattanooga-001.mp3)
-   - `audio/02.mp3` (6.3 MB, spoken, choral-arts-chattanooga-002.mp3)
-   - `audio/03.mp3` (18.1 MB, choral-arts-chattanooga-003.mp3)
-   - `audio/04-introit-kyrie.mp3` (22.2 MB)
-   - `audio/05-vanitas-vanitatum.mp3` (15.6 MB)
-   - `audio/06-agnus-dei.mp3` (15.5 MB — original file is named “Angus Dei”, title is Agnus Dei)
-   - `audio/07-sanctus.mp3` (18.6 MB)
-   - `audio/08-lux-aeterna.mp3` (22.5 MB)
-   - `audio/09.mp3` (3.9 MB, spoken)
-   - `audio/10.mp3` (9.0 MB)
-   - `audio/11.mp3` (0.7 MB, spoken)
-   - `audio/12.mp3` (17.8 MB)
-   - Or, from your Mac terminal in a clone of this repo: `cp` the 12 files into `audio/` with the names above, then `git add audio && git commit -m "Add 12 concert mixes" && git push`.
-3. Edit the title in `index.html` (and in `tracks.json`) for any track you name.
-4. The page picks up any file present in `audio/` — missing files show as “Mix coming soon.”
+- `audio/choral-arts-chattanooga-001.mp3` (5.3 MB)
+- `audio/choral-arts-chattanooga-002.mp3` (6.3 MB, spoken)
+- `audio/choral-arts-chattanooga-003.mp3` (18.1 MB)
+- `audio/choral-arts-chattanooga-004 - Introit - Kyrie.mp3` (22.2 MB)
+- `audio/choral-arts-chattanooga-005 - Vanitas Vanitatum.mp3` (15.6 MB)
+- `audio/choral-arts-chattanooga-006 - Angus Dei.mp3` (15.5 MB — file is named “Angus Dei”, title is Agnus Dei)
+- `audio/choral-arts-chattanooga-007 - Sanctus.mp3` (18.6 MB)
+- `audio/choral-arts-chattanooga-008 - Lux Aeterna.mp3` (22.5 MB)
+- `audio/choral-arts-chattanooga-009.mp3` (3.9 MB, spoken)
+- `audio/choral-arts-chattanooga-010.mp3` (9.0 MB)
+- `audio/choral-arts-chattanooga-011.mp3` (0.7 MB, spoken)
+- `audio/choral-arts-chattanooga-012.mp3` (17.8 MB)
+
+To replace a mix, replace the file in `audio/` with the same name, or update the filename in `index.html` and `tracks.json`. Edit the title in `index.html` (and in `tracks.json`) for any track you name.
 
 ## View it
 
